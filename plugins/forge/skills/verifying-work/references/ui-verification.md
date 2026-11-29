@@ -6,6 +6,13 @@ Use this reference when verifying changed UI behavior or visual quality, includi
 
 Identify what the user must see, compare, and do in the changed surface. Operate changed controls in the real browser at representative supported viewports and meaningful states, using typical and relevant boundary data. Native applications need equivalent evidence from their own platform. A build or a design statement alone does not prove the result.
 
+Compare the rendered UI with the planned priorities and any adopted mockup
+in the same representative state. Follow the task from the first visible
+information to the next action or detail. Check whether reused components
+still serve their intended role and whether the planned improvement resolves
+the observed difficulty. If the hierarchy differs, explain how the adaptation
+supports the task or correct it and recheck the affected state.
+
 Use the affected parts of the rendered layout to judge alignment, spacing and reading order.
 
 - In a row, trace the baseline of neighboring labels. Compare the top and bottom edges of peer buttons and fields, then check whether icons, labels and smaller badges sit on the intended center. Where controls wrap, resize through the first line break with realistic labels and see whether each action still sits with its group.

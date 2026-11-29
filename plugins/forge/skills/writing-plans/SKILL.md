@@ -25,7 +25,7 @@ Retain the referenced Spec's preferred names for the same concepts; do not subst
 
 For work affecting DB or external API access, apply the forge using-forge skill's data-access guidance. Include reuse boundaries, preserved correctness and comparable measurements where they affect the planned outcome; unrelated tasks need no performance checklist.
 
-For UI work, apply the forge using-forge skill's UI guidance. Include role consistency, disclosure, prerequisites, high-risk confirmation and observable verification where they affect the outcome. A local UI change needs no separate design plan or mandatory worksheet.
+When any part of the work changes the UI, apply the forge using-forge skill's UI guidance. In the working plan, identify the existing screen or component to reuse where available, any improvement the user's task calls for, and what the user should notice first in the affected states. Specify how to check those choices in the rendered UI and link an adopted mockup when one exists. Include prerequisites and high-risk confirmation where relevant. A brief decision in the current task is sufficient for a small change.
 
 For example, specify that duplicate requests produce one persisted charge, rather than prescribing the test file's internal structure. Diagrams and milestones are optional and should explain actual relationships.
 

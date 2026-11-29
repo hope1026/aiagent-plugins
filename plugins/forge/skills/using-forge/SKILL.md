@@ -83,7 +83,7 @@ Load a specialist only when its knowledge helps the task:
 - Planning or resuming coordinated work: the forge writing-plans or executing-plans skill.
 - Completion evidence or Canonical lifecycle judgment: the forge verifying-work skill.
 - Test creation, selection, repeated CI or deploy checks, or suite cleanup: read `references/test-policy.md` for coverage gaps, unit/integration/end-to-end boundaries, deduplication, and evidence reuse.
-- UI design, implementation, changes or evaluation: read `references/ui-work.md` for consistent roles, progressive disclosure, prerequisite guidance and high-risk action confirmation. Follow the product and platform; no design skill installation is required. Use the forge verifying-work skill for affected UI behavior and rendered evidence.
+- UI design or evaluation, and feature work that includes a UI change: read `references/ui-work.md` to decide what to reuse or improve, what users need to see first, and how to handle disclosure, prerequisites and high-risk actions. Follow the product and platform; no design skill installation is required. Use the forge verifying-work skill for affected UI behavior and rendered evidence.
 - Human-readable replies, progress reports, documents and requested views: the forge writing-tone skill, using its core rules directly for short responses; marketing or operations overlays when relevant.
 - Cross-agent extension authoring: the forge creating-agent-extensions skill.
 - Visualizing Forge sources or updating a Forge document: the forge visual-docs skill for meaning and source preservation, with format and layout chosen for the reader. General diagrams and explanations use current app capabilities. Existing HTML, source changes, or a checkpoint do not request generation or refresh.

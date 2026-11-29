@@ -8,7 +8,19 @@ new design system, separate plan, or full UI audit is required for every change.
 
 ## Establish consistent roles before implementation
 
-Inspect the existing product, approved design system, and relevant components.
+When a feature changes what users see or do, inspect existing screens that
+serve a similar purpose. Identify the patterns or components worth reusing.
+If the existing presentation makes the task harder, decide what to improve
+within the affected surface and why. If there is no comparable screen, use
+the user's task and the product's design system to guide the choice.
+
+For each state that changes the user's decision, establish what they need to
+notice first, what they need to compare together, and which details they can
+open later. Carry those choices into implementation. When a mockup has been
+adopted, keep it accessible with the plan or handoff and preserve its intended
+reading order as the layout adapts to the platform.
+
+Consult the approved design system and relevant components.
 Identify the main and supporting actions, headings, body content, status, and
 supporting information needed for the task. Reuse their established tokens,
 components and variants. Keep the product's visual concept coherent across
