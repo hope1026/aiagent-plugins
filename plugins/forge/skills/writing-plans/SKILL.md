@@ -9,7 +9,7 @@ Plan to resolve uncertainty, coordinate dependencies, or preserve a recovery poi
 
 ## Choose useful detail
 
-Start with the requested outcome, relevant constraints, and known dependencies. Inspect repository facts. Resolve only user-owned choices that materially change the result; a technical unknown can become an investigation with a concrete question and exit evidence.
+Start with the requested outcome, relevant constraints, and known dependencies. Inspect repository facts. If the user still needs to choose a direction, follow “Choosing a direction together” in the forge using-forge skill: present the viable directions that matter for this decision and explain your recommendation, then wait for their reply before drafting the plan. Plan directly from choices already made or delegated. A technical unknown can become an investigation with a concrete question and exit evidence.
 
 Use an existing session plan, issue, or checklist when it is sufficient. Save a standalone plan when independent review, handoff, or resumption needs one. Several files or steps alone do not require a new document. Do not write the implementation twice.
 
