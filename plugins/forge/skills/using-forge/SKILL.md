@@ -57,7 +57,7 @@ Use the same underlying sources for execution and human explanation. A task hand
 
 Read `references/source-context.md` when a saved handoff or source-change check is useful. Its optional tool captures selected files without imposing headings or document metadata. Ordinary reading needs no snapshot. A matching hash proves byte equality for selected files, not correct reasoning or complete dependency selection.
 
-When defining a domain concept or choosing or changing a shared name, read `references/terminology.md`. It owns Forge's naming guidance; reuse the project's authoritative definitions across implementation and explanation. Load the relevant context rather than naming from one isolated snippet.
+When a user mixes project terms or uses a different name for an established concept, check the project's definitions and usage. If the intended concept is clear, proceed using the established term and connect it to the user's wording in the first explanation. Read `references/terminology.md` for this mapping and when defining a domain concept or choosing or changing a shared name. It owns Forge's terminology guidance.
 
 When implementing, changing, or evaluating DB or external API access, read `references/data-access.md`. It owns guidance for scoped read reuse, invalidation, bounded work, shared time budgets and measured improvement. Apply it to the affected call path; ordinary unrelated work needs no performance audit.
 

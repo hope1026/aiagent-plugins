@@ -1,9 +1,23 @@
 # Terminology and Naming
 
-Use when introducing a domain concept, choosing a consequential identifier, or
-changing a name whose meaning is shared across work. This is Forge's shared
-naming guidance. Other skills apply it rather than maintaining another policy.
-The forge writing-tone skill owns how to express the resulting explanation.
+Use when interpreting a user's project terms, introducing a domain concept,
+choosing a consequential identifier, or changing a shared name. This is Forge's
+shared terminology guidance. The forge writing-tone skill owns how to express
+the resulting explanation.
+
+## Map the user's wording to project terms
+
+When the user mixes names or uses a different name, identify the concept from
+the request and the relevant project sources. Prefer the approved definition
+for that scope. When no approved definition applies, use the term consistently
+used in relevant project docs and code. Preserve distinctions when similar words
+refer to different concepts or levels of detail.
+
+If the mapping is clear, proceed with the established project term in the work
+and explain the mapping on first use as described in the forge writing-tone
+skill. Ask a focused question only if the sources leave more than one plausible
+meaning and the choice changes the work. If the project has yet to settle a name,
+say so and describe the concept in plain language.
 
 ## Establish the concept before its name
 
