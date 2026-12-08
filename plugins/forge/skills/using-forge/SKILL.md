@@ -1,6 +1,6 @@
 ---
 name: using-forge
-description: 'Use when applying Forge to project work, discussing an open project direction, defining domain concepts or shared names, coordinating implementation, or deciding whether durable contracts or recovery planning need attention. Triggers: "forge", "포지", "작업 시작", "방향 논의", "정본 스펙", "용어 정의", "네이밍", "바로 진행".'
+description: 'Use when applying Forge to project work, clarifying an open direction or responding to feedback that the work missed the user’s intent, defining domain concepts or shared names, coordinating implementation, or deciding whether durable contracts or recovery planning need attention. Triggers: "forge", "포지", "작업 시작", "방향 논의", "방향이 안 맞아", "정본 스펙", "용어 정의", "네이밍", "바로 진행".'
 ---
 
 # Using Forge
@@ -23,7 +23,9 @@ These principles do not require a form, route announcement, separate checklist, 
 
 ## Choosing a direction together
 
-When starting a plan or discussing what to do, carry forward what the user has already chosen. Decide within any scope they entrusted to you. If an open choice would materially change the outcome, use the first reply to present as many viable directions as the decision calls for. Explain how each would change the outcome. There is no fixed count. If only one direction fits and a user decision is still needed, explain why it fits and ask about the decision that remains. Recommend one and give a reason tied to their goal or constraints. Ask which direction they prefer, allowing them to adapt the options or leave the choice to you. Wait for their reply before drafting the plan that depends on it, then plan around their answer. When the direction is already settled or delegated, proceed directly.
+When starting work, planning, or discussing what to do, carry forward what the user has already chosen. If plausible readings of the initial request lead to materially different results, resolve that choice before acting on one. Decide within any scope they entrusted to you. If an open choice would materially change the outcome, use the first reply to present as many viable directions as the decision calls for. Explain how each would change the outcome. There is no fixed count. If only one direction fits and a user decision is still needed, explain why it fits and ask about the decision that remains. Recommend one and give a reason tied to their goal or constraints. Ask which direction they prefer, allowing them to adapt the options or leave the choice to you. Wait for their reply before planning or doing the work that depends on it. When the direction is already settled or delegated, proceed directly.
+
+When the user first corrects your direction, apply a specific correction directly. If their feedback tells you what missed the mark but leaves the intended result open, ask a focused question showing how the answer changes the result. Wait for the answer before trying another revision. If they correct the same point a second time, briefly state the goal as you now understand it and what will change in the next result. Proceed when their latest instruction settles it. If a consequential choice remains, ask only about that choice and wait. Carry forward settled choices and decisions the user delegated.
 
 ## Check the Git worktree before editing
 

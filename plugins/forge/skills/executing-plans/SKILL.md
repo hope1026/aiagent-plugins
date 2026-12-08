@@ -17,6 +17,8 @@ Before implementing a plan or resuming planned work, confirm that the plan was r
 
 Choose an order that respects dependencies and user priorities. Correct stale paths, commands, or implementation steps within the authorized scope and record changes that matter for recovery. A changed product outcome or unresolved contract conflict needs a user decision; independent authorized work can continue.
 
+When the user redirects work in progress, revisit the affected step using “Choosing a direction together” in the forge using-forge skill. Resume that step once the intended result is clear.
+
 Perform each bounded outcome and verify it using suitable existing tests, additional regression protection, or direct observation. TDD is optional unless requested or required by the project. Inspect worker results and confirm their evidence applies to the integrated state; rerun only missing or invalidated checks.
 
 If individual fixes keep passing while the requested completion conditions remain blocked, reassess task boundaries, dependencies and verification order. Use the forge systematic-debugging skill for recurring failure patterns, and revise the plan around the next demonstrable outcome or decisive uncertainty. Preserve the full requested scope and required project gates; neither patch counts nor a fixed retry limit determines progress.

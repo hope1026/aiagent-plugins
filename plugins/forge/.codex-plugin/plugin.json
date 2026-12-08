@@ -1,6 +1,6 @@
 {
   "name": "forge",
-  "version": "0.1.41+codex.20261203055747",
+  "version": "0.1.42+codex.20261208012820",
   "description": "Connect project knowledge to correct agent work and clear human explanations, with task-specific context, source tracking, proportional planning, and verified outcomes.",
   "author": {
     "name": "Onestar Lee"
