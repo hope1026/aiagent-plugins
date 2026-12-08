@@ -52,6 +52,12 @@ Before push, inspect the entire commit range ahead of the configured upstream. I
 
 Several local skill commits may share one release bump when published together. Inspect the whole outgoing range, not only the latest commit. Release remains separate from local implementation and verification.
 
+## Updating installed copies
+
+When asked to update Forge on a machine, apply the same published release to the Codex, Claude Code, and Antigravity installations. If the user names only specific apps, update those apps. Verify the installed version for each target, comparing the base release for Codex builds with a timestamp suffix. Report any target you could not update or verify.
+
+For an existing Antigravity global plugin at `~/.gemini/config/plugins/forge/`, sync the released Forge skills and update the version in its native `plugin.json`. Preserve Antigravity-specific rules and manifest settings. Compare the installed skill files with the published release and run `agy plugin validate ~/.gemini/config/plugins/forge`.
+
 ## Rule ownership
 
 | Owner | Responsibility |

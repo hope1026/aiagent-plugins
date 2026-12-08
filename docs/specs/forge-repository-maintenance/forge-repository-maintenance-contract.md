@@ -66,6 +66,8 @@ flowchart LR
 
 ### Canonical skill은 Forge 유지보수·배포의 실제 계약을 검증하고 스킬을 결과·권한·과잉 절차 시나리오로 평가하며 고정 절 수나 반례 개수를 요구하지 않아야 한다.
 
+로컬 설치본을 업데이트할 때는 Codex, Claude Code, Antigravity에 같은 Forge 배포 버전을 적용하고 각 설치본을 확인한다. 특정 앱을 지정한 요청은 해당 앱에만 적용한다. Antigravity는 기존 플러그인의 전용 규칙과 설정을 보존하고 배포 스킬 파일과 플러그인 검증 결과를 확인한다.
+
 ### `scripts/validate.sh`는 plugin skills, canonical extension skills, native adapters를 lint하고 모든 repository extension에 manager `validate`를 실행해 collision, drift, parity 오류를 거부해야 한다.
 
 ### Marketplace와 `scripts/install.sh`는 `plugins/forge/`만 배포하며 `.agent-extensions/`, `.agents/skills/`, `.claude/skills/`의 repository-only 항목을 설치 사용자에게 복사하지 않아야 한다.
@@ -139,5 +141,7 @@ flowchart LR
 - [Push 대상 commit에 `plugins/forge/skills/` 변경이 포함되면 canonical skill은 push 전에 Claude plugin의 base version을 현재 release보다 올리고, Codex plugin은 동일한 base version과 새로운 UTC timestamp suffix로 갱신하도록 요구해야 한다. 두 manifest 중 하나라도 이 조건을 충족하지 않으면 push를 중단해야 한다.](forge-repository-maintenance-contract.md#push-대상-commit에-pluginsforgeskills-변경이-포함되면-canonical-skill은-push-전에-claude-plugin의-base-version을-현재-release보다-올리고-codex-plugin은-동일한-base-version과-새로운-utc-timestamp-suffix로-갱신하도록-요구해야-한다-두-manifest-중-하나라도-이-조건을-충족하지-않으면-push를-중단해야-한다)
 
 ## Decisions & History
+
+- 2026-12-08 [CURRENT] 로컬 Forge 업데이트의 기본 대상은 Codex, Claude Code, Antigravity다. 사용자가 앱을 지정하면 그 범위에서 업데이트하고 설치 결과를 확인한다.
 
 - 2026-08-09 [CURRENT] Forge 자체 유지보수 절차는 `.agent-extensions/maintaining-forge/`를 정본으로 사용하며 사용자 설치용 플러그인과 분리한다.
